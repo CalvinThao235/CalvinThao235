@@ -1,1 +1,0 @@
-This page is for my CSC 193 Web Dev class.
